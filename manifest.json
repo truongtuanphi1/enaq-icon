@@ -1,0 +1,25 @@
+
+{
+  "name": "STAFF LEAVE ENAQ",
+  "short_name": "ENAQ",
+  "description": "Hệ thống quản lý nhân viên và nghỉ phép ENAQ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#142b49",
+  "theme_color": "#142b49",
+  "icons": [
+    {
+      "src": "./enaq-christmas-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./enaq-christmas-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
