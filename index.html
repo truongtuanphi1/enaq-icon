@@ -5,26 +5,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>STAFF LEAVE ENAQ</title>
-
+  <title>ENAQ CHRISTMAS</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="STAFF LEAVE ENAQ">
+  <meta name="apple-mobile-web-app-title" content="ENAQ CHRISTMAS">
   <meta name="theme-color" content="#142b49">
 
   <link rel="apple-touch-icon"
-        sizes="180x180"
         href="https://raw.githubusercontent.com/truongtuanphi1/enaq-icon/main/enaq-christmas-icon.png">
 
-  <link rel="icon"
-        type="image/png"
+  <link rel="icon" type="image/png"
         href="https://raw.githubusercontent.com/truongtuanphi1/enaq-icon/main/enaq-christmas-icon.png">
 </head>
 
-<body>
-  <script>
+<body style="margin:0;background:#142b49">
+<script>
+  const installed =
+    window.navigator.standalone === true ||
+    window.matchMedia('(display-mode: standalone)').matches;
+
+  if (installed) {
     window.location.replace(
       "https://script.google.com/macros/s/AKfycbwaAmxuBX9JytANOxbE5zwC536GPzhY7PcDmzvrl5PndrYwIn4rUTNB_N3jbyZkBHjO/exec"
     );
-  </script>
+  }
+</script>
 </body>
 </html>
